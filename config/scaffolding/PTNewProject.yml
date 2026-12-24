@@ -9,7 +9,7 @@ packages:
 services:
 - packages:
   - name: PTNewProject
-    version: 1.0.2
+    version: 1.0.3
   serviceName: project.ptnew.integrations:XZXZled
 - packages:
   - name: WmPublic
