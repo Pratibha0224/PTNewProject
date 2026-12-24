@@ -7,3 +7,12 @@ packages:
   gitUrl: https://github.com/Pratibha0224
   gitUsername: Pratibha0224
   gitBranch: main
+services:
+- serviceName: project.ptnew.integrations:XZXZled
+  packages:
+  - name: PTNewProject
+    version: "1.0"
+- serviceName: pub.date:getCurrentDate
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1415
