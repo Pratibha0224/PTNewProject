@@ -1,7 +1,7 @@
 info:
   model: int-scaffold
 packages:
-- gitBranch: main
+- gitBranch: release/1.0.1
   gitServerName: PT
   gitUrl: https://github.com/Pratibha0224
   gitUsername: Pratibha0224
@@ -15,4 +15,4 @@ services:
   - name: WmPublic
     version: 12.1.0.0.1415
   serviceName: pub.date:getCurrentDate
-version: '1.0'
+version: 1.0.1
