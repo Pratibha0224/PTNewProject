@@ -1,18 +1,18 @@
-version: "1.0"
 info:
   model: int-scaffold
 packages:
-- name: PTNewProject
+- gitBranch: main
   gitServerName: PT
   gitUrl: https://github.com/Pratibha0224
   gitUsername: Pratibha0224
-  gitBranch: main
+  name: PTNewProject
 services:
-- serviceName: project.ptnew.integrations:XZXZled
-  packages:
+- packages:
   - name: PTNewProject
-    version: "1.0"
-- serviceName: pub.date:getCurrentDate
-  packages:
+    version: 1.0.1
+  serviceName: project.ptnew.integrations:XZXZled
+- packages:
   - name: WmPublic
     version: 12.1.0.0.1415
+  serviceName: pub.date:getCurrentDate
+version: '1.0'
